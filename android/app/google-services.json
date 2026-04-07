@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "201077364091",
+    "project_id": "flutter-465c0",
+    "storage_bucket": "flutter-465c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:201077364091:android:db3d69f7753cd353c3d9de",
+        "android_client_info": {
+          "package_name": "com.example.firebase_posts_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1kU9agSy8KT2rqrmZ0v2dPyS-hIhMYkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
